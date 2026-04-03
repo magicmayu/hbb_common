@@ -158,8 +158,8 @@ const CHARS: &[char] = &[
 
 // pub const RENDEZVOUS_SERVERS: &[&str] = &["rs-ny.rustdesk.com"];
 // pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";
-pub const RENDEZVOUS_SERVERS: &[&str] = &["110.41.52.237"];
-pub const RS_PUB_KEY: &str = "+iKnXpjwHnxDjDYa+CddTGbwejMpkrhwAAtYZd4TOTI=";
+pub const RENDEZVOUS_SERVERS: &[&str] = &["47.121.143.84"];
+pub const RS_PUB_KEY: &str = "SP8SLSpjFy2iInkLp3cJmWb3g2YK2Fz0WkYcSCbC1G4=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
